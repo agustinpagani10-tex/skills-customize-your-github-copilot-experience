@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "loops-in-python",
+      "title": "Loops in Python",
+      "description": "Practicing for and while loops with counting and pattern exercises",
+      "path": "assignments/loops-in-python",
+      "dueDate": "2026-12-18"
     }
   ]
 }
