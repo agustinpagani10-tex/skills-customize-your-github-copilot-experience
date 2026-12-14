@@ -65,6 +65,20 @@
       "description": "Practicing for and while loops with counting and pattern exercises",
       "path": "assignments/loops-in-python",
       "dueDate": "2026-12-18"
+    },
+    {
+      "id": "function-mini-calculator",
+      "title": "Function Mini-Calculator",
+      "description": "Practice defining and using Python functions by building a beginner mini-calculator.",
+      "path": "assignments/function-mini-calculator",
+      "dueDate": "2026-12-21",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
